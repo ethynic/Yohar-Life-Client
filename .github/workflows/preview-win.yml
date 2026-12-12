@@ -1,0 +1,47 @@
+name: Preview Windows desktop ZIPs
+on:
+  push:
+    branches: [codex/windows-preview-zip]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        arch: [x64, ARM64]
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: '10.0.x'
+      - run: dotnet test apps/windows/YoharLife.Tests/YoharLife.Tests.csproj -c Release
+      - name: Build self-contained unpackaged client
+        shell: pwsh
+        env:
+          ARCH: ${{ matrix.arch }}
+        run: |
+          $rid = 'win-' + $env:ARCH.ToLowerInvariant()
+          dotnet publish apps/windows/YoharLife/YoharLife.csproj -r $rid -c Release -p:Platform=$env:ARCH -p:MSBuildEnableWorkloadResolver=false --self-contained true -o preview
+          if ($LASTEXITCODE -ne 0) { throw 'Publish failed' }
+          foreach ($file in 'YoharLife.exe','YoharLife.pri','App.xbf','YoharLife.dll','Microsoft.ui.xaml.dll','coreclr.dll') {
+            if (!(Test-Path "preview/$file")) {throw "Missing $file"}
+          }
+          Copy-Item LICENSE,NOTICE preview/
+          $zip = "YoharLife-0.1.0-$rid.zip"
+          tar.exe -a -cf $zip --exclude '*.pdb' -C preview .
+          if ($LASTEXITCODE -ne 0) { throw 'ZIP failed' }
+          Get-FileHash $zip -Algorithm SHA256
+      - name: Keep temporary test archive only
+        uses: actions/upload-artifact@v4
+        with:
+          name: windows-preview-${{ matrix.arch }}
+          path: YoharLife-0.1.0-win-*.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 1
