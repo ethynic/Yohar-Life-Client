@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSLocationUsageDescription</key>
+	<string>点击「使用当前位置」时，用城市级位置查询天气。</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>点击「使用当前位置」时，用城市级位置查询天气。</string>
+	<key>SUFeedURL</key>
+	<string>$(YOHAR_UPDATE_PRIMARY_FEED)</string>
+	<key>YoharBackupFeedURL</key>
+	<string>$(YOHAR_UPDATE_BACKUP_FEED)</string>
+	<key>SUPublicEDKey</key>
+	<string>$(YOHAR_UPDATE_PUBLIC_ED_KEY)</string>
+	<key>SUEnableAutomaticChecks</key>
+	<true/>
+	<key>SUAutomaticallyUpdate</key>
+	<false/>
+	<key>SUEnableSystemProfiling</key>
+	<false/>
+	<key>SUEnableInstallerLauncherService</key>
+	<true/>
+	<key>SUEnableDownloaderService</key>
+	<false/>
+	<key>SURequireSignedFeed</key>
+	<true/>
+	<key>SUVerifyUpdateBeforeExtraction</key>
+	<true/>
+	<key>SUSignedFeedFailureExpirationInterval</key>
+	<integer>0</integer>
+</dict>
+</plist>

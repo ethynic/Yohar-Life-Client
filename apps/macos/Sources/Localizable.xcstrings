@@ -1,0 +1,2757 @@
+{
+  "sourceLanguage": "zh-Hans",
+  "strings": {
+    "请先保存或放弃这项任务的编辑。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save or discard your edits to this task first."
+          }
+        }
+      }
+    },
+    "将从清单移除「%@」。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@” will be removed from the list."
+          }
+        }
+      }
+    },
+    "添加模型": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add Model"
+          }
+        }
+      }
+    },
+    "删除任务？": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete This Task?"
+          }
+        }
+      }
+    },
+    "删除": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete"
+          }
+        }
+      }
+    },
+    "清单": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "List"
+          }
+        }
+      }
+    },
+    "关闭提示": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dismiss Notice"
+          }
+        }
+      }
+    },
+    "全部": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All"
+          }
+        }
+      }
+    },
+    "按标签筛选": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filter by Tag"
+          }
+        }
+      }
+    },
+    "关闭任务详情": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close Task Details"
+          }
+        }
+      }
+    },
+    "返回任务列表": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back to Task List"
+          }
+        }
+      }
+    },
+    "新建任务": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Task"
+          }
+        }
+      }
+    },
+    "删除任务": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete Task"
+          }
+        }
+      }
+    },
+    "照片和视频": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photos and Videos"
+          }
+        }
+      }
+    },
+    "文件": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Files"
+          }
+        }
+      }
+    },
+    "长按说话": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hold to Speak"
+          }
+        }
+      }
+    },
+    "开始听写": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start Dictation"
+          }
+        }
+      }
+    },
+    "结束并整理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finish and Organize"
+          }
+        }
+      }
+    },
+    "取消听写": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel Dictation"
+          }
+        }
+      }
+    },
+    "编辑": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit"
+          }
+        }
+      }
+    },
+    "已取消这次听写。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dictation canceled."
+          }
+        }
+      }
+    },
+    "正在准备听写": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preparing dictation"
+          }
+        }
+      }
+    },
+    "松手整理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Release to Organize"
+          }
+        }
+      }
+    },
+    "松手发送": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Release to Send"
+          }
+        }
+      }
+    },
+    "无法删除任务，请重试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t delete the task. Try again."
+          }
+        }
+      }
+    },
+    "无法读取本机任务，原有数据已保留。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t read local tasks. The existing data is still saved."
+          }
+        }
+      }
+    },
+    "颜色主题": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Color Theme"
+          }
+        }
+      }
+    },
+    "深紫": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dark Purple"
+          }
+        }
+      }
+    },
+    "按住说话": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hold to Speak"
+          }
+        }
+      }
+    },
+    "更多任务操作": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More Task Actions"
+          }
+        }
+      }
+    },
+    "早上好": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good morning"
+          }
+        }
+      }
+    },
+    "你好": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hello"
+          }
+        }
+      }
+    },
+    "晚上好": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good evening"
+          }
+        }
+      }
+    },
+    "今天还有 %lld 项待处理。想先理一理哪件？": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You have %lld left today. Where would you like to start?"
+          }
+        }
+      }
+    },
+    "有什么想记下来，或想一起理清的？": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anything you’d like to jot down or think through?"
+          }
+        }
+      }
+    },
+    "示例": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Examples"
+          }
+        }
+      }
+    },
+    "提醒抢演唱会门票": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Set a concert ticket reminder"
+          }
+        }
+      }
+    },
+    "列一份聚会准备清单": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Make a party checklist"
+          }
+        }
+      }
+    },
+    "记下家长会时间": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Note a parent-teacher meeting"
+          }
+        }
+      }
+    },
+    "周五中午 12 点提醒我抢周杰伦演唱会的门票。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remind me at noon Friday to get Jay Chou concert tickets."
+          }
+        }
+      }
+    },
+    "周六晚上 6 点朋友来家里聚会，帮我列一下要提前准备什么。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Friends are coming over Saturday at 6 pm. Help me make a list of things to prepare."
+          }
+        }
+      }
+    },
+    "下周二下午 4 点提醒我去学校开孩子的家长会。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remind me next Tuesday at 4 pm about the parent-teacher meeting."
+          }
+        }
+      }
+    },
+    "待确认": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Needs Review"
+          }
+        }
+      }
+    },
+    "修改待确认": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review Changes"
+          }
+        }
+      }
+    },
+    "拟改截止日 %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proposed due date %@"
+          }
+        }
+      }
+    },
+    "安排 %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Planned for %@"
+          }
+        }
+      }
+    },
+    "提醒 %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reminder %@"
+          }
+        }
+      }
+    },
+    "核对任务内容": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review the task details"
+          }
+        }
+      }
+    },
+    "正在回复…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Replying…"
+          }
+        }
+      }
+    },
+    "正在处理…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Working…"
+          }
+        }
+      }
+    },
+    "梳理发布": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plan a Release"
+          }
+        }
+      }
+    },
+    "总结今天": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summarize Today"
+          }
+        }
+      }
+    },
+    "核对待办草稿": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review Task Draft"
+          }
+        }
+      }
+    },
+    "核对任务改动": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review Task Changes"
+          }
+        }
+      }
+    },
+    "主题互动预览": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Interactive Theme Preview"
+          }
+        }
+      }
+    },
+    "播放语音波形": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Play Voice Waveform"
+          }
+        }
+      }
+    },
+    "停止波形": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop Waveform"
+          }
+        }
+      }
+    },
+    "准备周末计划": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Make weekend plans"
+          }
+        }
+      }
+    },
+    "完成示例任务": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Complete the sample task"
+          }
+        }
+      }
+    },
+    "还原示例任务": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset the sample task"
+          }
+        }
+      }
+    },
+    "周六去散步": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Take a walk on Saturday"
+          }
+        }
+      }
+    },
+    "可以把出发时间也记下来。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You can add a departure time, too."
+          }
+        }
+      }
+    },
+    "发送示例": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send Sample"
+          }
+        }
+      }
+    },
+    "编辑转写": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit Transcript"
+          }
+        }
+      }
+    },
+    "转写文字": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transcript"
+          }
+        }
+      }
+    },
+    "继续整理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Organize Task"
+          }
+        }
+      }
+    },
+    "取消准备": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel Preparation"
+          }
+        }
+      }
+    },
+    "正在整理转写": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finalizing transcript"
+          }
+        }
+      }
+    },
+    "有另一处正在听写，请结束后再试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dictation is active elsewhere. Finish it and try again."
+          }
+        }
+      }
+    },
+    "滑到取消或编辑，或原地松手": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slide to cancel or edit, or release in place."
+          }
+        }
+      }
+    },
+    "按住告诉 Yohar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hold to Tell Yohar"
+          }
+        }
+      }
+    },
+    "已创建任务": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Created"
+          }
+        }
+      }
+    },
+    "已创建任务，提醒时间已过。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task created. The reminder time has passed."
+          }
+        }
+      }
+    },
+    "请先添加模型，再使用语音新建任务。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add a model to create tasks by voice."
+          }
+        }
+      }
+    },
+    "没能整理刚才的语音，请重试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t organize that recording. Try again."
+          }
+        }
+      }
+    },
+    "任务库已更换。请放弃并重新录入。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The task library changed. Discard this draft and record again."
+          }
+        }
+      }
+    },
+    "查看任务": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View Task"
+          }
+        }
+      }
+    },
+    "设置模型": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Model Settings"
+          }
+        }
+      }
+    },
+    "放弃": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discard"
+          }
+        }
+      }
+    },
+    "正在整理任务…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Organizing task…"
+          }
+        }
+      }
+    },
+    "任务尚未保存，已保留整理后的内容。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The task couldn’t be saved. The draft is still here."
+          }
+        }
+      }
+    },
+    "重试保存": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retry Save"
+          }
+        }
+      }
+    },
+    "重试整理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retry Organizing"
+          }
+        }
+      }
+    },
+    "逾期": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Overdue"
+          }
+        }
+      }
+    },
+    "未来": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Upcoming"
+          }
+        }
+      }
+    },
+    "其他待办": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other To-Dos"
+          }
+        }
+      }
+    },
+    "已完成": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Completed"
+          }
+        }
+      }
+    },
+    "未完成": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Incomplete"
+          }
+        }
+      }
+    },
+    "排序": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reorder"
+          }
+        }
+      }
+    },
+    "向上移动": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Move Up"
+          }
+        }
+      }
+    },
+    "向下移动": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Move Down"
+          }
+        }
+      }
+    },
+    "安排到今天": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schedule for Today"
+          }
+        }
+      }
+    },
+    "任务或任务库已在别处更新。请重新操作。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This task or task library changed elsewhere. Try again."
+          }
+        }
+      }
+    },
+    "清单已在别处更新。请重新排序。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The list changed elsewhere. Reorder it again."
+          }
+        }
+      }
+    },
+    "无法保存清单顺序。请重试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t save the list order. Try again."
+          }
+        }
+      }
+    },
+    "无法安排任务，请重试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t schedule the task. Try again."
+          }
+        }
+      }
+    },
+    "另有 %lld 个标签": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld more tags"
+          }
+        }
+      }
+    },
+    "提醒，%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reminder at %@"
+          }
+        }
+      }
+    },
+    "提醒时间已过，%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expired reminder at %@"
+          }
+        }
+      }
+    },
+    "保存并提醒": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save and Remind"
+          }
+        }
+      }
+    },
+    "放弃未保存的修改？": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discard unsaved changes?"
+          }
+        }
+      }
+    },
+    "已保存的任务会保留。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Previously saved tasks are kept."
+          }
+        }
+      }
+    },
+    "任务已保存。正在核对系统通知…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task saved. Checking the system notification…"
+          }
+        }
+      }
+    },
+    "任务已保存，提醒已安排。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task saved and reminder scheduled."
+          }
+        }
+      }
+    },
+    "任务已保存。提醒已清除。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task saved and reminder cleared."
+          }
+        }
+      }
+    },
+    "提醒时间已过。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The reminder time has passed."
+          }
+        }
+      }
+    },
+    "任务已保存。未能核对系统提醒。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task saved. Couldn’t verify the system reminder."
+          }
+        }
+      }
+    },
+    "任务已保存。系统未能安排提醒。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task saved. The system couldn’t schedule the reminder."
+          }
+        }
+      }
+    },
+    "确认后会保存任务，并安排系统通知。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This saves the task and schedules a system notification."
+          }
+        }
+      }
+    },
+    "请选择将来的提醒时间": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a future reminder time."
+          }
+        }
+      }
+    },
+    "提醒时间已过。请选择新的时间或清除提醒。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a new reminder time or clear the expired reminder."
+          }
+        }
+      }
+    },
+    "任务尚未保存。请检查标题。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task not saved. Check the title."
+          }
+        }
+      }
+    },
+    "提醒尚未生效。保存后会更新系统通知。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save the task to update its system notification."
+          }
+        }
+      }
+    },
+    "修改提醒": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit Reminder"
+          }
+        }
+      }
+    },
+    "重试提醒": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retry Reminder"
+          }
+        }
+      }
+    },
+    "打开通知设置": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Notification Settings"
+          }
+        }
+      }
+    },
+    "已保存任务。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task saved."
+          }
+        }
+      }
+    },
+    "提醒": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reminder"
+          }
+        }
+      }
+    },
+    "未设置": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not Set"
+          }
+        }
+      }
+    },
+    "清除": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear"
+          }
+        }
+      }
+    },
+    "%lld 项": {},
+    "+%lld": {},
+    "API Key": {},
+    "API Key 以明文保存在本机。": {},
+    "Today": {},
+    "Today 推荐": {},
+    "Yohar Life": {},
+    "Yohar Life 标志": {},
+    "© 2026 Yohar Life. 保留所有权利。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "© 2026 Yohar Life. All rights reserved."
+          }
+        }
+      }
+    },
+    "与你近期关注的「%@」有关。": {},
+    "主更新源暂不可用，正在尝试备用源。": {},
+    "之前安排过，尚未完成。": {},
+    "今天交给法务可留出审核时间。": {},
+    "今天推进可给对方留出处理时间。": {},
+    "今天暂无待办": {},
+    "今日已完成 · %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Completed Today · %lld"
+          }
+        }
+      }
+    },
+    "从 Today 移出": {},
+    "任务已保存。macOS 未能安排提醒。": {},
+    "任务已保存。提醒已交给 macOS。": {},
+    "任务已保存。提醒时间已过，未安排通知。": {},
+    "任务已保存。系统通知权限未开启，未安排提醒。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task saved. Allow notifications to schedule the reminder."
+          }
+        }
+      }
+    },
+    "任务标题": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Title"
+          }
+        }
+      }
+    },
+    "使用 %@ 处理待办？": {},
+    "使用 %@ 解析新待办？": {},
+    "例如：摄影展已经结束": {},
+    "保存": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save"
+          }
+        }
+      }
+    },
+    "保存密钥": {},
+    "修改已预览，请核对后保存。": {},
+    "允许并预览": {},
+    "允许模型处理修改指令？": {},
+    "全部任务": {},
+    "关于": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About"
+          }
+        }
+      }
+    },
+    "创建标签": {},
+    "加入 Today": {},
+    "加入 Today：%@": {},
+    "发现新版本 %@。": {},
+    "发送": {},
+    "发送新待办时，所选服务会收到这次的文字和日期参考。使用费用由服务商计入你的账户。": {},
+    "取消": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        }
+      }
+    },
+    "告诉我你要做什么": {},
+    "告诉我你要怎么改": {},
+    "备注": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notes"
+          }
+        }
+      }
+    },
+    "外观": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appearance"
+          }
+        }
+      }
+    },
+    "安排到 Today": {},
+    "完成": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        }
+      }
+    },
+    "完成任务：%@": {},
+    "密钥已保存到本机。": {},
+    "已保存密钥": {},
+    "已完成任务": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Completed Tasks"
+          }
+        }
+      }
+    },
+    "已完成：": {},
+    "已是最新版本。": {},
+    "已标记为紧急，今天可以优先处理。": {},
+    "已标记为重要，今天可以优先推进。": {},
+    "已移除此设备上的密钥。": {},
+    "已读取上一份有效的任务备份。": {},
+    "已配置": {},
+    "当前版本高于更新源中的版本。": {},
+    "当前默认": {},
+    "录音并转写为文字。设备不支持本机转写时，Apple 可能在线处理音频。": {},
+    "待办提醒": {},
+    "待办：": {},
+    "恢复待办：%@": {},
+    "截止日期": {},
+    "找不到已保存的 API Key，请重新保存。": {},
+    "提醒时间": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reminder Time"
+          }
+        }
+      }
+    },
+    "撤销上次操作": {},
+    "放弃更改": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discard Changes"
+          }
+        }
+      }
+    },
+    "新建标签": {},
+    "新标签名称": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Tag Name"
+          }
+        }
+      }
+    },
+    "新版本需要更高版本的 macOS。": {},
+    "无法保存任务。请重试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't save the task. Try again."
+          }
+        }
+      }
+    },
+    "无法保存任务或附件。请确认附件可访问后重试。": {},
+    "无法保存本机记忆的原始记录。": {},
+    "无法启动麦克风，可以继续打字。": {},
+    "无法访问本机密钥文件，请重试。": {},
+    "无法读取所选附件。": {},
+    "无法读取本地任务。原来的数据已保留。": {},
+    "无法读取本机记忆，仍可使用任务推荐。": {},
+    "无法读取本机密钥文件。": {},
+    "无法预览已保存的附件。": {},
+    "明天到期，今天交给法务可留出审核时间。": {},
+    "明天到期，今天可以先推进。": {},
+    "明天到期，今天推进可给对方留出处理时间。": {},
+    "暂无与此 Mac 兼容的更新。": {},
+    "暂无往日完成记录": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No tasks completed on previous days"
+          }
+        }
+      }
+    },
+    "暂无未完成任务": {},
+    "暂无适合加入今天的任务": {},
+    "暂时无法完成软件更新，请稍后重试。": {},
+    "暂时无法确定日期或时间，已保留原话。": {},
+    "更换密钥": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Replace API Key"
+          }
+        }
+      }
+    },
+    "更新你最近在关注的事": {},
+    "更新近况": {},
+    "有待办已设定提醒时间，但系统通知权限未开启。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Some tasks have reminders, but notifications are turned off."
+          }
+        }
+      }
+    },
+    "有待办的提醒未能恢复。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Some reminders couldn’t be restored."
+          }
+        }
+      }
+    },
+    "有未保存的更改": {},
+    "服务商报告余额、额度或请求频率受限。": {},
+    "服务商报告额度或频率受限，原文已保留。请稍后重试。": {},
+    "服务商拒绝访问，原文已保留。请检查密钥后重试。": {},
+    "服务商拒绝访问，请检查 API Key 和账号权限。": {},
+    "未配置": {},
+    "本机模型暂不可用，暂时无法更新记忆。": {},
+    "松绿": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pine Green"
+          }
+        }
+      }
+    },
+    "构建号": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Build"
+          }
+        }
+      }
+    },
+    "标准 API Key": {},
+    "标签": {},
+    "检查新版本": {},
+    "模型": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Model"
+          }
+        }
+      }
+    },
+    "模型暂未返回可用的示例待办。": {},
+    "模型未返回可用的结果，原文已保留。请重试。": {},
+    "模型请求失败，原文已保留。请检查网络后重试。": {},
+    "模型还不能确定内容，原文已保留。请补充后重试。": {},
+    "橙色": {},
+    "正在测试连接": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testing connection"
+          }
+        }
+      }
+    },
+    "正在解析…": {},
+    "正在解析修改…": {},
+    "此标签暂无待办": {},
+    "此版本尚未配置软件更新。": {},
+    "没有可用的麦克风，可以继续打字。": {},
+    "测试连接": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test Connection"
+          }
+        }
+      }
+    },
+    "淡紫": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Light Purple"
+          }
+        }
+      }
+    },
+    "深蓝": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deep Blue"
+          }
+        }
+      }
+    },
+    "添加密钥": {},
+    "添加截止日期": {},
+    "添加提醒": {},
+    "添加附件": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add Attachment"
+          }
+        }
+      }
+    },
+    "清空指令": {},
+    "清除截止日期": {},
+    "清除提醒": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear Reminder"
+          }
+        }
+      }
+    },
+    "版本": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version"
+          }
+        }
+      }
+    },
+    "界面语言": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Language"
+          }
+        }
+      }
+    },
+    "确认任务": {},
+    "确认提醒": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirm Reminder"
+          }
+        }
+      }
+    },
+    "确认近况": {},
+    "离开前要保存当前任务吗？": {},
+    "移除密钥": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove API Key"
+          }
+        }
+      }
+    },
+    "移除附件：%@": {},
+    "简体中文": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Simplified Chinese"
+          }
+        }
+      }
+    },
+    "粉色": {},
+    "紧急": {},
+    "紫色": {},
+    "红色": {},
+    "继续编辑": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep Editing"
+          }
+        }
+      }
+    },
+    "绿色": {},
+    "编辑任务": {},
+    "编辑提醒": {},
+    "自动下载并安装更新": {},
+    "自动检查更新": {},
+    "蓝色": {},
+    "设为默认": {},
+    "设置": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        }
+      }
+    },
+    "语言": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Language"
+          }
+        }
+      }
+    },
+    "语音识别失败，可以继续打字。": {},
+    "语音识别暂时没有回应，可以继续打字。": {},
+    "语音识别权限未开启，可以继续打字。": {},
+    "请先确认修改预览，或放弃更改。": {},
+    "请先确认修改预览，或放弃更改后退出。": {},
+    "请说清要改的字段，或清空这句话后直接编辑。": {},
+    "请输入有效的 API Key。": {},
+    "请配置可用的模型后重试，修改指令已保留。": {},
+    "请配置可用的模型，已保留原文。": {},
+    "跟随系统": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "System Default"
+          }
+        }
+      }
+    },
+    "软件更新": {},
+    "软件更新暂不可用。": {},
+    "近况原话已保存，但无法写入本机记忆。": {},
+    "这会替换当前近况，原话保存在本机。": {},
+    "这次和之后提交的修改指令及日期参考会发送给 %@。使用费用计入你的服务商账户。": {},
+    "这次未能更新本机记忆。": {},
+    "这次没有听清，可以重试或继续打字。": {},
+    "连接成功，模型已返回有效的示例待办。": {},
+    "连接测试失败，请检查网络或稍后重试。": {},
+    "退出前要保存当前任务吗？": {},
+    "选为默认后，每次发送新待办都会将这次的文字和日期参考发给所选服务。测试连接只发送示例文字。费用由服务商计入你的账户。": {},
+    "配置模型": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configure Model"
+          }
+        }
+      }
+    },
+    "重新读取": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reload"
+          }
+        }
+      }
+    },
+    "重要": {},
+    "重试": {},
+    "附件": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attachments"
+          }
+        }
+      }
+    },
+    "预览": {},
+    "预览附件：%@": {},
+    "颜色": {},
+    "麦克风权限未开启，可以继续打字。": {},
+    "默认": {},
+    "服务商会处理本次待办对话的消息或本次修改指令，以及日期参考。费用计入你的服务商账户。": {},
+    "设为默认后，所选服务会收到本次待办对话的消息和日期参考。修改已有待办时，只发送本次修改指令和日期参考。测试连接只发送示例文字。费用计入你的服务商账户。": {},
+    "你": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You"
+          }
+        }
+      }
+    },
+    "回复智能体": {},
+    "查看待办草稿": {},
+    "正在梳理…": {},
+    "继续梳理": {},
+    "确认添加": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirm and Add"
+          }
+        }
+      }
+    },
+    "结束梳理": {},
+    "梳理任务": {},
+    "返回 Today": {},
+    "返回对话": {},
+    "智能体": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Assistant"
+          }
+        }
+      }
+    },
+    "直接记下来": {},
+    "截止日期：%@": {},
+    "提醒时间：%@": {},
+    "标签：%@": {},
+    "先前草稿（待核对）": {},
+    "语音输入": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voice Input"
+          }
+        }
+      }
+    },
+    "语音识别语言": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speech Recognition Language"
+          }
+        }
+      }
+    },
+    "跟随系统时，按 macOS 的首选语言顺序选择识别语言。没有匹配项时使用普通话。": {},
+    "普通话": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mandarin"
+          }
+        }
+      }
+    },
+    "English (US)": {},
+    "正在准备录音…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preparing to record…"
+          }
+        }
+      }
+    },
+    "现在可以说话": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You can speak now"
+          }
+        }
+      }
+    },
+    "正在转写…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transcribing…"
+          }
+        }
+      }
+    },
+    "停止录音": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop Recording"
+          }
+        }
+      }
+    },
+    "麦克风未收到音频，可以重试或继续打字。": {},
+    "所选语言的语音识别暂不可用，可以继续打字。": {},
+    "珍珠白": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pearl White"
+          }
+        }
+      }
+    },
+    "暗夜黑": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Midnight Black"
+          }
+        }
+      }
+    },
+    "偏好设置": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preferences"
+          }
+        }
+      }
+    },
+    "任务": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasks"
+          }
+        }
+      }
+    },
+    "应用信息": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Information"
+          }
+        }
+      }
+    },
+    "关闭设置": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close Settings"
+          }
+        }
+      }
+    },
+    "尚未配置": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not Configured"
+          }
+        }
+      }
+    },
+    "返回设置": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back to Settings"
+          }
+        }
+      }
+    },
+    "API Key 无效，请检查后重试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The API key is invalid. Check the key and try again."
+          }
+        }
+      }
+    },
+    "主动发送的对话文字和日期参考由所选服务商处理。语音在设备上转写，模型费用计入服务商账户。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The selected provider processes the messages and date references you send. Speech is transcribed on your device. Model charges apply to your provider account."
+          }
+        }
+      }
+    },
+    "保存失败，请重试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't save. Try again."
+          }
+        }
+      }
+    },
+    "保存并使用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save and Use"
+          }
+        }
+      }
+    },
+    "取消更换": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel Replacement"
+          }
+        }
+      }
+    },
+    "如果这是当前模型，助理会返回添加模型页面。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If this is your current model, the assistant will ask you to add a model."
+          }
+        }
+      }
+    },
+    "密钥已存入钥匙串": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "API key stored in Keychain"
+          }
+        }
+      }
+    },
+    "已保存，助理正在使用此模型。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saved. The assistant is now using this model."
+          }
+        }
+      }
+    },
+    "已移除本机密钥。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The API key was removed from this device."
+          }
+        }
+      }
+    },
+    "当前模型": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current Model"
+          }
+        }
+      }
+    },
+    "无法访问本机钥匙串。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't access Keychain on this device."
+          }
+        }
+      }
+    },
+    "无法读取此服务商的密钥。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't read the API key for this provider."
+          }
+        }
+      }
+    },
+    "服务商": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Provider"
+          }
+        }
+      }
+    },
+    "服务商与模型": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Provider and Model"
+          }
+        }
+      }
+    },
+    "服务商返回了无法识别的结果，请重试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The provider returned an unrecognized response. Try again."
+          }
+        }
+      }
+    },
+    "模型额度或请求频率受限，请检查服务商账户。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The model's quota or rate limit was reached. Check your provider account."
+          }
+        }
+      }
+    },
+    "移除失败，请重试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't remove the API key. Try again."
+          }
+        }
+      }
+    },
+    "移除此设备上的 API Key？": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove the API key from this device?"
+          }
+        }
+      }
+    },
+    "管理密钥": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manage API Key"
+          }
+        }
+      }
+    },
+    "输入 API Key": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter API Key"
+          }
+        }
+      }
+    },
+    "输入标准 API Key": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter Standard API Key"
+          }
+        }
+      }
+    },
+    "连接失败，请检查网络后重试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connection failed. Check your network and try again."
+          }
+        }
+      }
+    },
+    "连接成功。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connection successful."
+          }
+        }
+      }
+    },
+    "重新检查": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check Again"
+          }
+        }
+      }
+    },
+    "23日": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "23rd"
+          }
+        }
+      }
+    },
+    "任务与助理双栏预览": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Two-pane preview with tasks and assistant"
+          }
+        }
+      }
+    },
+    "任务单栏预览": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Single-pane task preview"
+          }
+        }
+      }
+    },
+    "助理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Assistant"
+          }
+        }
+      }
+    },
+    "助理单栏预览": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Single-pane assistant preview"
+          }
+        }
+      }
+    },
+    "打开任务详情 %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open task details for %@"
+          }
+        }
+      }
+    },
+    "任务详情": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Details"
+          }
+        }
+      }
+    },
+    "正在保存…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saving…"
+          }
+        }
+      }
+    },
+    "已保存": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saved"
+          }
+        }
+      }
+    },
+    "保存失败": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't Save"
+          }
+        }
+      }
+    },
+    "要做什么？": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What needs to be done?"
+          }
+        }
+      }
+    },
+    "写下要准备的材料、关键步骤或需要注意的细节": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Note any materials, key steps, or details to remember."
+          }
+        }
+      }
+    },
+    "点完成以应用提醒并安排系统通知。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap Done to apply the reminder and schedule a system notification."
+          }
+        }
+      }
+    },
+    "标签名称": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tag Name"
+          }
+        }
+      }
+    },
+    "已读取最新任务库。请重试保存。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loaded the latest task data. Try saving again."
+          }
+        }
+      }
+    },
+    "已保存「%@」。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saved “%@”."
+          }
+        }
+      }
+    },
+    "语音新建任务": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create Task by Voice"
+          }
+        }
+      }
+    },
+    "停止并创建": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop and Create"
+          }
+        }
+      }
+    },
+    "添加模型后使用助理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add a model to use the assistant"
+          }
+        }
+      }
+    },
+    "截止 %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Due %@"
+          }
+        }
+      }
+    },
+    "请输入任务标题后再保存。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter a task title before saving."
+          }
+        }
+      }
+    },
+    "自动保存中…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto-saving…"
+          }
+        }
+      }
+    },
+    "已保存任务": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Saved"
+          }
+        }
+      }
+    },
+    "关闭": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        }
+      }
+    },
+    "重新读取已保存版本？": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reload the saved version?"
+          }
+        }
+      }
+    },
+    "放弃尚未保存的更改？": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discard unsaved changes?"
+          }
+        }
+      }
+    },
+    "上次成功保存的版本会保留。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your last saved version will be kept."
+          }
+        }
+      }
+    },
+    "通知设置": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notification Settings"
+          }
+        }
+      }
+    },
+    "互动预览": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Interactive Preview"
+          }
+        }
+      }
+    },
+    "停止播放": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop Preview"
+          }
+        }
+      }
+    },
+    "核对发布清单": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review the launch checklist"
+          }
+        }
+      }
+    },
+    "发布前先做什么？": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What should I do first before launch?"
+          }
+        }
+      }
+    },
+    "先在一台干净的 Mac 上试装，然后确认应用能启动。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try installing the app on a clean Mac first, then confirm it launches."
+          }
+        }
+      }
+    },
+    "录音已结束。请重新开始并点「停止并创建」。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recording ended. Start again and tap “Stop and Create.”"
+          }
+        }
+      }
+    },
+    "删除这项任务？": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete this task?"
+          }
+        }
+      }
+    },
+    "待处理 %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Pending"
+          }
+        }
+      }
+    },
+    "完成排序": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done Reordering"
+          }
+        }
+      }
+    },
+    "拖动排序": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drag to Reorder"
+          }
+        }
+      }
+    },
+    "上移": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Move Up"
+          }
+        }
+      }
+    },
+    "下移": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Move Down"
+          }
+        }
+      }
+    },
+    "取消整理": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel Processing"
+          }
+        }
+      }
+    },
+    "无法保存任务。编辑内容已保留，请重试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't save the task. Your edits were kept. Try again."
+          }
+        }
+      }
+    },
+    "没能听清要创建哪一项任务，请再说一次。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't identify the task. Please say it again."
+          }
+        }
+      }
+    },
+    "模型或密钥有变更，转写已保留。请检查模型设置。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The model or API key changed. Your transcript was kept. Check model settings."
+          }
+        }
+      }
+    },
+    "模型额度或请求频率受限，转写已保留。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The model's quota or rate limit was reached. Your transcript was kept."
+          }
+        }
+      }
+    },
+    "模型返回的任务内容无法读取，转写已保留。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't read the task returned by the model. Your transcript was kept."
+          }
+        }
+      }
+    },
+    "模型服务未接受整理请求，转写已保留。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The model provider rejected the request. Your transcript was kept."
+          }
+        }
+      }
+    },
+    "暂时无法连接模型，转写已保留。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't connect to the model. Your transcript was kept."
+          }
+        }
+      }
+    },
+    "任务操作": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Task Actions"
+          }
+        }
+      }
+    },
+    "提醒：%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reminder: %@"
+          }
+        }
+      }
+    },
+    "本地任务数据已更新。请核对后重试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Local task data was updated. Review it and try again."
+          }
+        }
+      }
+    },
+    "任务已更新。编辑内容已保留，请比较后重试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The task was updated. Your edits were kept. Compare the changes and try again."
+          }
+        }
+      }
+    },
+    "提醒时间已过。请修改时间或清除提醒。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The reminder time has passed. Change the time or clear the reminder."
+          }
+        }
+      }
+    },
+    "任务或本地数据已更新。请重新打开任务后再操作。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The task or local data was updated. Reopen the task and try again."
+          }
+        }
+      }
+    },
+    "重新读取已保存版本": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reload Saved Version"
+          }
+        }
+      }
+    },
+    "无法读取本地任务。原来的数据已保留。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't read local tasks. Your existing data was kept."
+          }
+        }
+      }
+    },
+    "提醒状态": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reminder Status"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,40 @@
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.mobileprovision
+secrets/
+credentials/
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.xcuserstate
+xcuserdata/
+# Build / dependencies
+node_modules/
+dist/
+build/
+.next/
+.swiftpm/
+.build/
+DerivedData/
+Pods/
+.gradle/
+.dart_tool/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+# Local data and reports
+coverage/
+*.log
+*.sqlite*
+*.db
+.local/
+artifacts/

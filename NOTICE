@@ -1,0 +1,11 @@
+Yohar Life
+Copyright 2026 Yohar Life contributors
+
+The free client source and the task snapshot contract are licensed under
+Apache-2.0. The license does not grant trademark rights. The Yohar Life name
+and icon may not be used to imply endorsement of a third-party distribution.
+
+Dependencies retain their own terms. In particular, macOS uses Sparkle
+(https://github.com/sparkle-project/Sparkle). Windows uses the Windows App
+SDK and .NET. Retain the notices supplied by these dependencies when packaging.
+No proprietary server implementation is included.

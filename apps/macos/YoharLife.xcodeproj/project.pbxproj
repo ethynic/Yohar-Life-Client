@@ -1,0 +1,226 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 77;
+	objects = {
+		BB0000000000000000000000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = { LastSwiftUpdateCheck = 2700; LastUpgradeCheck = 2700; };
+			buildConfigurationList = BB0000000000000000000001 /* Project configurations */;
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = ("zh-Hans", Base);
+			mainGroup = BB0000000000000000000010;
+			packageReferences = (BB00000000000000000000C0 /* Sparkle */);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = BB0000000000000000000012 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (BB0000000000000000000070 /* YoharLife */);
+		};
+		BB0000000000000000000001 /* Project configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (BB00000000000000000000A0 /* Debug */, BB00000000000000000000A1 /* Release */, BB00000000000000000000A2 /* Distribution */);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BB0000000000000000000002 /* Target configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (BB00000000000000000000B0 /* Debug */, BB00000000000000000000B1 /* Release */, BB00000000000000000000B2 /* Distribution */);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BB0000000000000000000010 = {
+			isa = PBXGroup;
+			children = (BB0000000000000000000011 /* Sources */, BB0000000000000000000012 /* Products */,
+			            BB0000000000000000000013 /* ScopedTaskAssistant.swift */);
+			sourceTree = "<group>";
+		};
+		BB0000000000000000000011 /* Sources */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		BB0000000000000000000012 /* Products */ = {
+			isa = PBXGroup;
+			children = (BB0000000000000000000040 /* YoharLife.app */);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BB0000000000000000000013 /* ScopedTaskAssistant.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = ScopedTaskAssistant.swift;
+			path = ../shared/ScopedTaskAssistant.swift;
+			sourceTree = SOURCE_ROOT;
+		};
+		BB0000000000000000000014 /* ScopedTaskAssistant.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = BB0000000000000000000013 /* ScopedTaskAssistant.swift */;
+		};
+		BB0000000000000000000040 /* YoharLife.app */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = YoharLife.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		BB0000000000000000000070 /* YoharLife */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BB0000000000000000000002 /* Target configurations */;
+			buildPhases = (BB0000000000000000000080 /* Sources */, BB0000000000000000000084 /* Frameworks */, BB0000000000000000000088 /* Resources */);
+			buildRules = ();
+			dependencies = ();
+			fileSystemSynchronizedGroups = (BB0000000000000000000011 /* Sources */);
+			name = YoharLife;
+			packageProductDependencies = (BB00000000000000000000C1 /* Sparkle */);
+			productName = YoharLife;
+			productReference = BB0000000000000000000040 /* YoharLife.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BB0000000000000000000080 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (BB0000000000000000000014 /* ScopedTaskAssistant.swift in Sources */);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB0000000000000000000084 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (BB00000000000000000000C2 /* Sparkle in Frameworks */);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB0000000000000000000088 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB00000000000000000000A0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ENABLE_TESTABILITY = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		BB00000000000000000000A1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		BB00000000000000000000A2 /* Distribution */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Distribution;
+		};
+		BB00000000000000000000B0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CODE_SIGN_ENTITLEMENTS = Config/YoharLife.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Config/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Yohar Life";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "把你主动口述的待办转成文字，仅在语音录入时访问麦克风。";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "将口述待办转成可编辑的文字。设备不支持本机转写时，Apple 可能在线处理音频。";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../Frameworks");
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = life.yohar.mac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		BB00000000000000000000B1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CODE_SIGN_ENTITLEMENTS = Config/YoharLife.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Config/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Yohar Life";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "把你主动口述的待办转成文字，仅在语音录入时访问麦克风。";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "将口述待办转成可编辑的文字。设备不支持本机转写时，Apple 可能在线处理音频。";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../Frameworks");
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = life.yohar.mac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		BB00000000000000000000B2 /* Distribution */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Developer ID Application";
+				CODE_SIGN_STYLE = Manual;
+				CODE_SIGN_ENTITLEMENTS = "Config/YoharLife-WeatherKit.entitlements";
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Config/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Yohar Life";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "把你主动口述的待办转成文字，仅在语音录入时访问麦克风。";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "将口述待办转成可编辑的文字。设备不支持本机转写时，Apple 可能在线处理音频。";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../Frameworks");
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = life.yohar.mac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Distribution;
+		};
+		BB00000000000000000000C0 /* Sparkle */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/sparkle-project/Sparkle.git";
+			requirement = { kind = exactVersion; version = 2.10.1; };
+		};
+		BB00000000000000000000C1 /* Sparkle */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB00000000000000000000C0 /* Sparkle */;
+			productName = Sparkle;
+		};
+		BB00000000000000000000C2 /* Sparkle in Frameworks */ = {
+			isa = PBXBuildFile;
+			productRef = BB00000000000000000000C1 /* Sparkle */;
+		};
+	};
+	rootObject = BB0000000000000000000000 /* Project object */;
+}

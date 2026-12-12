@@ -1,0 +1,316 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA0000000000000000000A56 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000055 /* RootView.swift */; };
+		AA0000000000000000000A57 /* YoharLifeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000057 /* YoharLifeApp.swift */; };
+		AA0000000000000000000A58 /* Workspace.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000058 /* Workspace.swift */; };
+		AA0000000000000000000A59 /* AssistantPane.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000059 /* AssistantPane.swift */; };
+		AA0000000000000000000A5A /* TaskConversation.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000005A /* TaskConversation.swift */; };
+		AA0000000000000000000A6F /* ScopedTaskAssistant.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000006F /* ScopedTaskAssistant.swift */; };
+		AA0000000000000000000A5B /* WorkspaceAppearance.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000005B /* WorkspaceAppearance.swift */; };
+		AA0000000000000000000A5C /* WorkspaceSettingsPane.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000005C /* WorkspaceSettingsPane.swift */; };
+		AA0000000000000000000A5D /* TaskModelKeychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000005D /* TaskModelKeychain.swift */; };
+		AA0000000000000000000A5E /* AppLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000005E /* AppLanguage.swift */; };
+		AA0000000000000000000A5F /* TaskModelSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000005F /* TaskModelSettings.swift */; };
+		AA0000000000000000000A61 /* WorkspaceModelSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000061 /* WorkspaceModelSettings.swift */; };
+		AA0000000000000000000A62 /* CloudTaskModelClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000062 /* CloudTaskModelClient.swift */; };
+		AA0000000000000000000A63 /* TaskIntake.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000063 /* TaskIntake.swift */; };
+		AA0000000000000000000A64 /* TaskData.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000064 /* TaskData.swift */; };
+		AA0000000000000000000A65 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000065 /* Assets.xcassets */; };
+		AA0000000000000000000B99 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000099 /* PrivacyInfo.xcprivacy */; };
+		AA0000000000000000000A66 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000066 /* Localizable.xcstrings */; };
+		AA0000000000000000000A67 /* TaskDetailPane.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000067 /* TaskDetailPane.swift */; };
+		AA0000000000000000000A68 /* TaskTags.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000068 /* TaskTags.swift */; };
+		AA0000000000000000000A69 /* WorkspaceTaskStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000069 /* WorkspaceTaskStorage.swift */; };
+		AA0000000000000000000A6A /* TaskReminders.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000006A /* TaskReminders.swift */; };
+		AA0000000000000000000A6B /* AppleVoiceCapture.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000006B /* AppleVoiceCapture.swift */; };
+		AA0000000000000000000A6C /* VoiceComposerState.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000006C /* VoiceComposerState.swift */; };
+		AA0000000000000000000A6D /* VoiceComposerBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000006D /* VoiceComposerBar.swift */; };
+		AA0000000000000000000A6E /* WorkspaceWeather.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000006E /* WorkspaceWeather.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AA0000000000000000000040 /* YoharLife.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = YoharLife.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA0000000000000000000055 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000057 /* YoharLifeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YoharLifeApp.swift; sourceTree = "<group>"; };
+		AA0000000000000000000060 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = App/Info.plist; sourceTree = "<group>"; };
+		AA0000000000000000000058 /* Workspace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Workspace.swift; sourceTree = "<group>"; };
+		AA0000000000000000000059 /* AssistantPane.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssistantPane.swift; sourceTree = "<group>"; };
+		AA000000000000000000005A /* TaskConversation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TaskConversation.swift; path = ../shared/TaskConversation.swift; sourceTree = SOURCE_ROOT; };
+		AA000000000000000000006F /* ScopedTaskAssistant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ScopedTaskAssistant.swift; path = ../shared/ScopedTaskAssistant.swift; sourceTree = SOURCE_ROOT; };
+		AA000000000000000000005B /* WorkspaceAppearance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkspaceAppearance.swift; sourceTree = "<group>"; };
+		AA000000000000000000005C /* WorkspaceSettingsPane.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkspaceSettingsPane.swift; sourceTree = "<group>"; };
+		AA000000000000000000005D /* TaskModelKeychain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskModelKeychain.swift; sourceTree = "<group>"; };
+		AA000000000000000000005E /* AppLanguage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppLanguage.swift; path = ../macos/Sources/AppLanguage.swift; sourceTree = SOURCE_ROOT; };
+		AA000000000000000000005F /* TaskModelSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TaskModelSettings.swift; path = ../macos/Sources/TaskModelSettings.swift; sourceTree = SOURCE_ROOT; };
+		AA0000000000000000000061 /* WorkspaceModelSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = WorkspaceModelSettings.swift; path = Sources/App/WorkspaceModelSettings.swift; sourceTree = SOURCE_ROOT; };
+		AA0000000000000000000062 /* CloudTaskModelClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CloudTaskModelClient.swift; path = ../macos/Sources/CloudTaskModelClient.swift; sourceTree = SOURCE_ROOT; };
+		AA0000000000000000000063 /* TaskIntake.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TaskIntake.swift; path = ../macos/Sources/TaskIntake.swift; sourceTree = SOURCE_ROOT; };
+		AA0000000000000000000064 /* TaskData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TaskData.swift; path = ../macos/Sources/TaskData.swift; sourceTree = SOURCE_ROOT; };
+		AA0000000000000000000065 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = App/Assets.xcassets; sourceTree = SOURCE_ROOT; };
+		AA0000000000000000000099 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = App/PrivacyInfo.xcprivacy; sourceTree = SOURCE_ROOT; };
+		AA0000000000000000000066 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; name = Localizable.xcstrings; path = ../macos/Sources/Localizable.xcstrings; sourceTree = SOURCE_ROOT; };
+		AA0000000000000000000067 /* TaskDetailPane.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskDetailPane.swift; sourceTree = "<group>"; };
+		AA0000000000000000000068 /* TaskTags.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TaskTags.swift; path = ../macos/Sources/TaskTags.swift; sourceTree = SOURCE_ROOT; };
+		AA0000000000000000000069 /* WorkspaceTaskStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkspaceTaskStorage.swift; sourceTree = "<group>"; };
+		AA000000000000000000006A /* TaskReminders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TaskReminders.swift; path = ../macos/Sources/TaskReminders.swift; sourceTree = SOURCE_ROOT; };
+		AA000000000000000000006B /* AppleVoiceCapture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleVoiceCapture.swift; sourceTree = "<group>"; };
+		AA000000000000000000006C /* VoiceComposerState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceComposerState.swift; sourceTree = "<group>"; };
+		AA000000000000000000006D /* VoiceComposerBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceComposerBar.swift; sourceTree = "<group>"; };
+		AA000000000000000000006E /* WorkspaceWeather.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkspaceWeather.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA0000000000000000000084 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA0000000000000000000010 = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000011 /* App Sources */,
+				AA0000000000000000000065 /* Assets.xcassets */,
+				AA0000000000000000000099 /* PrivacyInfo.xcprivacy */,
+				AA0000000000000000000066 /* Localizable.xcstrings */,
+				AA0000000000000000000060 /* Info.plist */,
+				AA0000000000000000000012 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000011 /* App Sources */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000057 /* YoharLifeApp.swift */,
+				AA0000000000000000000055 /* RootView.swift */,
+				AA000000000000000000005A /* TaskConversation.swift */,
+				AA000000000000000000006F /* ScopedTaskAssistant.swift */,
+				AA0000000000000000000059 /* AssistantPane.swift */,
+				AA000000000000000000005B /* WorkspaceAppearance.swift */,
+				AA000000000000000000005C /* WorkspaceSettingsPane.swift */,
+				AA000000000000000000005D /* TaskModelKeychain.swift */,
+				AA000000000000000000005E /* AppLanguage.swift */,
+				AA000000000000000000005F /* TaskModelSettings.swift */,
+				AA0000000000000000000061 /* WorkspaceModelSettings.swift */,
+				AA0000000000000000000062 /* CloudTaskModelClient.swift */,
+				AA0000000000000000000063 /* TaskIntake.swift */,
+				AA0000000000000000000064 /* TaskData.swift */,
+				AA0000000000000000000058 /* Workspace.swift */,
+				AA0000000000000000000067 /* TaskDetailPane.swift */,
+				AA0000000000000000000068 /* TaskTags.swift */,
+				AA0000000000000000000069 /* WorkspaceTaskStorage.swift */,
+				AA000000000000000000006A /* TaskReminders.swift */,
+				AA000000000000000000006B /* AppleVoiceCapture.swift */,
+				AA000000000000000000006C /* VoiceComposerState.swift */,
+				AA000000000000000000006D /* VoiceComposerBar.swift */,
+				AA000000000000000000006E /* WorkspaceWeather.swift */,
+			);
+			name = "App Sources";
+			path = Sources/App;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000012 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000040 /* YoharLife.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA0000000000000000000070 /* YoharLife */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA00000000000000000009C1 /* Build configuration list for PBXNativeTarget "YoharLife" */;
+			buildPhases = (
+				AA0000000000000000000080 /* Sources */,
+				AA0000000000000000000084 /* Frameworks */,
+				AA0000000000000000000088 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = YoharLife;
+			productName = YoharLife;
+			productReference = AA0000000000000000000040 /* YoharLife.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA0000000000000000000000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					AA0000000000000000000070 = {
+						SystemCapabilities = {
+							com.apple.WeatherKit = { enabled = 1; };
+						};
+					};
+				};
+			};
+			buildConfigurationList = AA00000000000000000009C0 /* Build configuration list for PBXProject "YoharLife" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				"zh-Hans",
+				Base,
+			);
+			mainGroup = AA0000000000000000000010;
+			productRefGroup = AA0000000000000000000012 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA0000000000000000000070 /* YoharLife */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA0000000000000000000088 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000000000000000000A65 /* Assets.xcassets in Resources */,
+				AA0000000000000000000B99 /* PrivacyInfo.xcprivacy in Resources */,
+				AA0000000000000000000A66 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA0000000000000000000080 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000000000000000000A57 /* YoharLifeApp.swift in Sources */,
+				AA0000000000000000000A56 /* RootView.swift in Sources */,
+				AA0000000000000000000A5A /* TaskConversation.swift in Sources */,
+				AA0000000000000000000A6F /* ScopedTaskAssistant.swift in Sources */,
+				AA0000000000000000000A59 /* AssistantPane.swift in Sources */,
+				AA0000000000000000000A5B /* WorkspaceAppearance.swift in Sources */,
+				AA0000000000000000000A5C /* WorkspaceSettingsPane.swift in Sources */,
+				AA0000000000000000000A5D /* TaskModelKeychain.swift in Sources */,
+				AA0000000000000000000A5E /* AppLanguage.swift in Sources */,
+				AA0000000000000000000A5F /* TaskModelSettings.swift in Sources */,
+				AA0000000000000000000A61 /* WorkspaceModelSettings.swift in Sources */,
+				AA0000000000000000000A62 /* CloudTaskModelClient.swift in Sources */,
+				AA0000000000000000000A63 /* TaskIntake.swift in Sources */,
+				AA0000000000000000000A64 /* TaskData.swift in Sources */,
+				AA0000000000000000000A58 /* Workspace.swift in Sources */,
+				AA0000000000000000000A67 /* TaskDetailPane.swift in Sources */,
+				AA0000000000000000000A68 /* TaskTags.swift in Sources */,
+				AA0000000000000000000A69 /* WorkspaceTaskStorage.swift in Sources */,
+				AA0000000000000000000A6A /* TaskReminders.swift in Sources */,
+				AA0000000000000000000A6B /* AppleVoiceCapture.swift in Sources */,
+				AA0000000000000000000A6C /* VoiceComposerState.swift in Sources */,
+				AA0000000000000000000A6D /* VoiceComposerBar.swift in Sources */,
+				AA0000000000000000000A6E /* WorkspaceWeather.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AA0000000000000000000A90 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ENABLE_TESTABILITY = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		AA0000000000000000000A91 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		AA0000000000000000000D95 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = life.yohar.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		AA0000000000000000000D96 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/WeatherKit.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = life.yohar.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA00000000000000000009C0 /* Build configuration list for PBXProject "YoharLife" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000A90 /* Debug */,
+				AA0000000000000000000A91 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA00000000000000000009C1 /* Build configuration list for PBXNativeTarget "YoharLife" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000D95 /* Debug */,
+				AA0000000000000000000D96 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AA0000000000000000000000 /* Project object */;
+}
