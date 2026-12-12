@@ -17,6 +17,33 @@ public sealed class TaskWorkflowTests
     public void DraftUsesCalendarDays(string input, int offset) =>
         Assert.Equal(Today.AddDays(offset), TaskIntake.Draft(input, Today).DueOn);
 
+    [Theory]
+    [InlineData("明天先做，周五交方案，今天下午三点提醒我")]
+    [InlineData("周五交方案，安排到明天，今天下午三点提醒我")]
+    public void PlanningAndReminderRemainIndependentOfDeadline(string input)
+    {
+        var draft = TaskIntake.Draft(input, Today);
+        Assert.Equal("交方案", draft.Title);
+        Assert.Equal(Today.AddDays(1), draft.PlannedOn);
+        Assert.Equal(Today.AddDays(4), draft.DueOn);
+        Assert.Equal(Today.ToDateTime(new TimeOnly(15, 0)), draft.ReminderAt!.Value.DateTime);
+        Assert.False(draft.IsToday(Today));
+        Assert.True(draft.IsToday(Today.AddDays(1)));
+    }
+
+    [Theory]
+    [InlineData("周三或周五交稿")]
+    [InlineData("明天交稿，周五交稿")]
+    [InlineData("明天先做，后天先做，周五交稿")]
+    public void AmbiguousDatesRequireManualChoiceEvenWithModelProposal(string input)
+    {
+        var turn = new IntakeTurn("draft", null, null, "交稿", "2026-11-27", null, null);
+        var draft = TaskIntake.Draft(input, Today, turn);
+        Assert.Null(draft.DueOn);
+        Assert.Null(draft.PlannedOn);
+        Assert.Equal(input, draft.Title);
+    }
+
     [Fact]
     public void ReminderRequiresAnExplicitTimeAndCue()
     {

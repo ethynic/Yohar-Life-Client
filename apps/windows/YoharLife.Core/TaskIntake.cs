@@ -11,6 +11,7 @@ public sealed record IntakeEdit(string Field, string Operation, string? Value);
 public static class TaskIntake
 {
     private const string DayPrefix = @"(?:\d{4}-\d{2}-\d{2}|(?:\d{4}年)?\d{1,2}月\d{1,2}[日号]?|大后天|后天|明天|明早|今天|今晚|(?:下|本)?(?:周|星期)[一二三四五六日天])";
+    private const string PlanCue = @"^(?:" + DayPrefix + @"\s*(?:先做|先处理|开始做|开始处理|开始准备|动手)|(?:安排到|安排在|计划在)\s*" + DayPrefix + @")";
     private const string LabelCue = @"(?:加上|加个|打上|添加|补上)\s*(?:标签\s*[：:]?\s*)?([^，,。.!！；;\r\n]+?)标签(?=$|[，,。.!！；;\r\n])|(?:标签(?:为|是)?|标为|标记为|标成)\s*[：:]?\s*([^。.!！；;\r\n]+)";
     private const string NotesCue = @"^备注(?:写上|加上|写成|写为|写|是|为|[:：])\s*(.+)$";
 
@@ -18,29 +19,31 @@ public static class TaskIntake
     {
         var statements = (evidence ?? [input]).ToArray();
         var clauses = statements.SelectMany(Clauses).ToArray();
-        var dates = clauses.Select(source => Deadline(source, today)).OfType<DateOnly>().Distinct().ToArray();
-        var localDue = dates.Length == 1 ? (DateOnly?)dates[0] : null;
-        var date = DateOnly.TryParseExact(turn?.DueOn, "yyyy-MM-dd", CultureInfo.InvariantCulture,
-            DateTimeStyles.None, out var proposed) && dates.Contains(proposed)
-            ? proposed : localDue;
+        var plans = clauses.Where(IsPlan).Select(source => Day(source, today)).OfType<DateOnly>().Distinct().ToArray();
+        var deadlines = clauses.Where(source => !IsPlan(source)).Select(source => Deadline(source, today))
+            .OfType<DateOnly>().Distinct().ToArray();
+        // A model cannot resolve conflicting dates on the user's behalf.
+        var unclear = deadlines.Length > 1 || plans.Length > 1 ||
+            clauses.Any(source => !Regex.IsMatch(source, NotesCue) && Regex.Matches(source, DayPrefix).Count > 1);
+        DateOnly? date = !unclear && deadlines.Length == 1 ? deadlines[0] : null;
         var reminderIndex = Array.FindLastIndex(clauses, source => source.Contains("提醒"));
         var reminderContext = reminderIndex < 0 ? "" : clauses[reminderIndex];
         if (reminderIndex >= 0 && Reminder(reminderContext, today) is null && reminderIndex + 1 < clauses.Length &&
             Regex.IsMatch(clauses[reminderIndex + 1], @"^(?:上午|下午|晚上|凌晨)?[零一二三四五六七八九十两\d]{1,3}(?:[:：]\d{2}|点(?:半|\d{1,2}分?)?)$"))
             reminderContext += "，" + clauses[reminderIndex + 1];
-        var reminder = Reminder(reminderContext, Day(reminderContext, today) ?? date ?? today);
-        var title = string.IsNullOrWhiteSpace(turn?.Title) ? LocalTitle(input) : turn.Title.Trim();
+        var reminder = unclear ? null : Reminder(reminderContext, Day(reminderContext, today) ?? date ?? today);
+        var title = unclear ? string.Join("，", statements) : string.IsNullOrWhiteSpace(turn?.Title) ? LocalTitle(input) : turn.Title.Trim();
         var explicitNotes = clauses.Select(source => Regex.Match(source, NotesCue)).Where(match => match.Success)
             .Select(match => match.Groups[1].Value.Trim());
         var verifiedNotes = (turn?.Notes ?? "").Split('\n', StringSplitOptions.TrimEntries | StringSplitOptions.RemoveEmptyEntries)
             .Where(note => note != title && statements.Any(source => source.Contains(note, StringComparison.Ordinal)))
             .Concat(explicitNotes)
             .Distinct(StringComparer.Ordinal);
-        var planToday = title.Length > 0 && date is null &&
+        var planToday = !unclear && plans.Length == 0 && title.Length > 0 && date is null &&
             (reminder is null || DateOnly.FromDateTime(reminder.Value.LocalDateTime) == today);
         return new TaskItem
         {
-            Title = title, DueOn = date, PlannedOn = planToday ? today : null, ReminderAt = reminder,
+            Title = title, DueOn = date, PlannedOn = !unclear && plans.Length == 1 ? plans[0] : planToday ? today : null, ReminderAt = reminder,
             Notes = string.Join("\n", verifiedNotes)
         };
     }
@@ -90,6 +93,9 @@ public static class TaskIntake
     private static string[] Clauses(string source) =>
         source.Split(['，', ',', '。', '；', ';', '\n'], StringSplitOptions.TrimEntries | StringSplitOptions.RemoveEmptyEntries);
 
+    private static bool IsPlan(string clause) => Regex.IsMatch(clause, PlanCue) &&
+        !Regex.IsMatch(clause, "提醒|截止|到期|最晚|最迟");
+
     private static DateOnly? Deadline(string clause, DateOnly today)
     {
         if (Regex.IsMatch(clause, NotesCue) || Regex.IsMatch(clause, @"^(?:加上|加个|打上|添加|标签|标为)")) return null;
@@ -99,7 +105,8 @@ public static class TaskIntake
 
     private static string LocalTitle(string input)
     {
-        var title = Clauses(input).FirstOrDefault(clause => !Regex.IsMatch(clause, NotesCue) &&
+        var title = Clauses(input).FirstOrDefault(clause =>
+            !Regex.IsMatch(clause, PlanCue + @"$") && !Regex.IsMatch(clause, NotesCue) &&
             !Regex.IsMatch(clause, @"^(?:截止(?:日(?:期)?)?|到期|加上|加个|打上|标签|标为)(?:[:：\s]|$)|^(?:加上|加个|打上).+标签$")) ?? input.Trim();
         title = Regex.Replace(title, "^" + DayPrefix + @"\s*(?:上午|下午|晚上|凌晨|中午)?\s*", "");
         title = Regex.Replace(title, @"^(?:(?:上午|下午|晚上|凌晨|中午)\s*)?(?:(?:[一二三四五六七八九十两\d]{1,3})(?:[:：]\d{2}|[点时](?:半|\d{1,2}分?)?)\s*)?提醒我\s*", "");

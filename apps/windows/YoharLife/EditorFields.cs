@@ -30,16 +30,35 @@ public sealed partial class MainWindow
         }, "\uE787", surface: true);
         fields.Children.Add(addDate);
 
+        var plannedDate = DatePicker(null, draft.Item.PlannedOn);
+        plannedDate.HorizontalAlignment = HorizontalAlignment.Left;
+        Name(plannedDate, "安排日期");
+        var planRow = Stack(8, horizontal: true);
+        var planLabel = Label("安排日期", 13);
+        planLabel.VerticalAlignment = VerticalAlignment.Center;
+        planRow.Children.Add(planLabel);
+        planRow.Children.Add(plannedDate);
+        var clearPlan = AccentButton("", () => plannedDate.Date = null, "\uE894", surface: true);
+        Name(clearPlan, "清除安排日期");
+        ToolTipService.SetToolTip(clearPlan, "清除安排日期");
+        planRow.Children.Add(clearPlan);
+        fields.Children.Add(planRow);
         var plan = new Button();
         plan.Click += (_, _) =>
         {
-            draft.Item = draft.Item with { PlannedOn = draft.Item.PlannedOn == today ? null : today };
+            plannedDate.Date = draft.Item.PlannedOn == today ? null
+                : new DateTimeOffset(today.ToDateTime(new TimeOnly(12, 0), DateTimeKind.Local));
+        };
+        plannedDate.DateChanged += (_, _) =>
+        {
+            draft.Item = draft.Item with { PlannedOn = ToDay(plannedDate.Date) };
             RefreshSchedule();
         };
         fields.Children.Add(plan);
         fields.Children.Add(ReminderButton(draft));
         void RefreshSchedule()
         {
+            clearPlan.IsEnabled = draft.Item.PlannedOn is not null;
             var hasDate = draft.Item.DueOn is not null;
             dateRow.Visibility = hasDate ? Visibility.Visible : Visibility.Collapsed;
             addDate.Visibility = hasDate ? Visibility.Collapsed : Visibility.Visible;

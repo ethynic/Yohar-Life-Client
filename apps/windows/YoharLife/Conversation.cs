@@ -71,7 +71,7 @@ public sealed partial class MainWindow
         if (input.Length == 0) { composer.Focus(FocusState.Programmatic); return; }
         if (direct || ActiveProvider is not { } provider)
         {
-            BeginEditor(TaskIntake.Draft(input, today) with { TagIds = TaskIntake.ExplicitTags([input], Tags) }, isNew: true);
+            BeginEditor(TaskIntake.Draft(input, today) with { TagIds = TaskIntake.ExplicitTags(new[] { input }, Tags) }, isNew: true);
             return;
         }
         threadProvider = provider;
