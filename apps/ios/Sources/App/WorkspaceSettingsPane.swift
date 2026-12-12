@@ -144,7 +144,11 @@ struct WorkspaceSettingsPane: View {
     @ViewBuilder
     private func content(for section: Section) -> some View {
         switch section {
-        case .history: history
+        case .history:
+            if let store = workspace.backupStore {
+                TaskBackupView(store: store, reload: workspace.reloadTasks)
+            }
+            history
         case .appearance: appearance
         case .language: languageChoices
         case .model:

@@ -109,7 +109,7 @@ struct TaskWindow: View {
             HStack(spacing: 0) {
                 sidebar
                 if page == .settings {
-                    TaskSettings(history: workspace.completedHistory, weeklyReview: workspace.weeklyReview, updates: updates, models: models,
+                    TaskSettings(history: workspace.completedHistory, workspace: workspace, weeklyReview: workspace.weeklyReview, updates: updates, models: models,
                                  theme: $theme, language: $language, speechLanguage: $speechLanguage,
                                  section: $settingsSection, onUseModel: finishModelConfiguration)
                 } else if let assistantTaskID {

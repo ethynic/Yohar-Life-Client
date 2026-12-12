@@ -257,7 +257,7 @@ final class TaskWorkspace {
     }
 
     var taskDatasetID: UUID? { snapshot?.datasetId }
-    var canEdit: Bool { snapshot != nil }
+    var canEdit: Bool { snapshot != nil && !needsRecovery }
     var showsFirstTaskGuide: Bool { !loadFailed && snapshot?.tasks.isEmpty == true }
     var canUndoRecommendation: Bool {
         guard let undo = recommendationUndo, undo.day == today,
@@ -292,6 +292,7 @@ final class TaskWorkspace {
         }
     }
 
+    var backupStore: TaskFileStore { store }
     private(set) var needsRecovery = false
     var weeklyReview: String? { snapshot?.weeklyReview(through: today) }
 
@@ -1012,6 +1013,7 @@ final class TaskWorkspace {
         retryReminder: UUID? = nil, interaction: MemoryInteraction? = nil, readBack: Bool = false,
         basedOn current: TaskSnapshot? = nil, replacing expected: TaskFileStore.WriteBase? = nil
     ) -> Bool {
+        guard !needsRecovery else { return false }
         var next = pending
         next.snapshotId = UUID()
         do {

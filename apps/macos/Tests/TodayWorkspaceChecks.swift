@@ -10,6 +10,25 @@ struct TodayWorkspaceChecks {
         let file = try AttachmentSelection(url: source)
         let storedFile = store.directory.appending(path: "attachments/" + file.id.uuidString)
         var library = try store.save(TaskSnapshot(tasks: [.init(title: "A", attachmentIds: [file.id])]), adding: [file])
+        let exported = TaskFileStore(directory: try store.exportFolder(to: root))
+        let preview = try exported.loadPortableSnapshot()
+        let other = TaskFileStore(directory: root.appending(path: "restored"))
+        try other.restoreFolder(from: exported, preview: preview)
+        let check = try other.loadPortableSnapshot()
+        precondition(check == preview && check.attachments?.count == 1)
+        do {
+            try other.restoreFolder(from: exported, preview: preview)
+            preconditionFailure("should not overwrite an existing library")
+        } catch TaskFileStore.StoreError.staleSnapshot {}
+        let damaged = exported.directory.appending(path: "attachments/" + file.id.uuidString)
+        try Data("oops".utf8).write(to: damaged)
+        let empty = TaskFileStore(directory: root.appending(path: "empty"))
+        do {
+            try empty.restoreFolder(from: exported, preview: preview)
+            preconditionFailure("corrupt attachment accepted")
+        } catch TaskFileStore.StoreError.invalidAttachment {}
+        let afterFailure = try empty.load()
+        precondition(afterFailure.isNew)
         library.tasks = []
         library.snapshotId = UUID()
         library = try store.save(library)

@@ -313,9 +313,66 @@ struct TaskFileStore {
         }
     }
 
+    // The export contains only portable task data. Never copy an entire application directory.
+    func exportFolder(to parent: URL) throws -> URL {
+        let current = try load()
+        guard !current.isNew && !current.recovered else { throw StoreError.invalidReference }
+        var snapshot = current.snapshot
+        snapshot.scopedAssistantReceipts = nil
+        let name = "Yohar-Life-" + UUID().uuidString
+        let final = parent.appending(path: name, directoryHint: .isDirectory)
+        let staging = TaskFileStore(directory: parent.appending(path: "." + name, directoryHint: .isDirectory))
+        try FileManager.default.createDirectory(at: staging.directory, withIntermediateDirectories: false)
+        do {
+            try staging.copySnapshot(snapshot, from: self)
+            guard try staging.loadPortableSnapshot() == snapshot else { throw StoreError.invalidReference }
+            try FileManager.default.moveItem(at: staging.directory, to: final)
+            return final
+        } catch {
+            try? FileManager.default.removeItem(at: staging.directory)
+            throw error
+        }
+    }
+
+    func restoreFolder(from source: TaskFileStore, preview: TaskSnapshot) throws {
+        try withManifestLock {
+            guard try load().isNew, try source.loadPortableSnapshot() == preview else {
+                throw StoreError.staleSnapshot
+            }
+            try copySnapshot(preview, from: source)
+        }
+    }
+
+    private func copySnapshot(_ snapshot: TaskSnapshot, from source: TaskFileStore) throws {
+        let files = snapshot.attachments ?? []
+        var copied = [URL]()
+        do {
+            if !files.isEmpty {
+                try FileManager.default.createDirectory(at: attachmentsDirectory, withIntermediateDirectories: true)
+            }
+            for item in files {
+                let destination = attachmentFile(item.id)
+                try FileManager.default.copyItem(at: source.attachmentFile(item.id), to: destination)
+                copied.append(destination)
+            }
+            try validateFiles(in: snapshot)
+            try saveManifest(snapshot)
+        } catch {
+            for url in copied { try? FileManager.default.removeItem(at: url) }
+            throw error
+        }
+    }
+
     // Use the same folder structure for a standalone JSON or an unpacked ZIP.
     func loadPortableSnapshot() throws -> TaskSnapshot {
+        let properties = try manifest.resourceValues(forKeys: [.isRegularFileKey, .isSymbolicLinkKey, .fileSizeKey])
+        guard properties.isRegularFile == true, properties.isSymbolicLink != true,
+              let size = properties.fileSize, size <= 32 * 1024 * 1024 else { throw StoreError.invalidReference }
         var snapshot = try decode(Data(contentsOf: manifest))
+        if !(snapshot.attachments ?? []).isEmpty {
+            let folder = try attachmentsDirectory.resourceValues(forKeys: [.isDirectoryKey, .isSymbolicLinkKey])
+            guard folder.isDirectory == true, folder.isSymbolicLink != true else { throw StoreError.invalidAttachment }
+        }
         try validateFiles(in: snapshot)
         snapshot.scopedAssistantReceipts = nil
         return snapshot

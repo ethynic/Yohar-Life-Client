@@ -21,6 +21,7 @@
 		AA0000000000000000000A62 /* CloudTaskModelClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000062 /* CloudTaskModelClient.swift */; };
 		AA0000000000000000000A63 /* TaskIntake.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000063 /* TaskIntake.swift */; };
 		AA0000000000000000000A64 /* TaskData.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000064 /* TaskData.swift */; };
+		AA0000000000000000000B98 /* TaskBackupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000098 /* TaskBackupView.swift */; };
 		AA0000000000000000000A65 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000065 /* Assets.xcassets */; };
 		AA0000000000000000000B99 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000099 /* PrivacyInfo.xcprivacy */; };
 		AA0000000000000000000A66 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000066 /* Localizable.xcstrings */; };
@@ -52,6 +53,7 @@
 		AA0000000000000000000062 /* CloudTaskModelClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CloudTaskModelClient.swift; path = ../macos/Sources/CloudTaskModelClient.swift; sourceTree = SOURCE_ROOT; };
 		AA0000000000000000000063 /* TaskIntake.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TaskIntake.swift; path = ../macos/Sources/TaskIntake.swift; sourceTree = SOURCE_ROOT; };
 		AA0000000000000000000064 /* TaskData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TaskData.swift; path = ../macos/Sources/TaskData.swift; sourceTree = SOURCE_ROOT; };
+		AA0000000000000000000098 /* TaskBackupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TaskBackupView.swift; path = ../macos/Sources/TaskBackupView.swift; sourceTree = SOURCE_ROOT; };
 		AA0000000000000000000065 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = App/Assets.xcassets; sourceTree = SOURCE_ROOT; };
 		AA0000000000000000000099 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = App/PrivacyInfo.xcprivacy; sourceTree = SOURCE_ROOT; };
 		AA0000000000000000000066 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; name = Localizable.xcstrings; path = ../macos/Sources/Localizable.xcstrings; sourceTree = SOURCE_ROOT; };
@@ -104,6 +106,7 @@
 				AA0000000000000000000062 /* CloudTaskModelClient.swift */,
 				AA0000000000000000000063 /* TaskIntake.swift */,
 				AA0000000000000000000064 /* TaskData.swift */,
+				AA0000000000000000000098 /* TaskBackupView.swift */,
 				AA0000000000000000000058 /* Workspace.swift */,
 				AA0000000000000000000067 /* TaskDetailPane.swift */,
 				AA0000000000000000000068 /* TaskTags.swift */,
@@ -211,6 +214,7 @@
 				AA0000000000000000000A62 /* CloudTaskModelClient.swift in Sources */,
 				AA0000000000000000000A63 /* TaskIntake.swift in Sources */,
 				AA0000000000000000000A64 /* TaskData.swift in Sources */,
+				AA0000000000000000000B98 /* TaskBackupView.swift in Sources */,
 				AA0000000000000000000A58 /* Workspace.swift in Sources */,
 				AA0000000000000000000A67 /* TaskDetailPane.swift in Sources */,
 				AA0000000000000000000A68 /* TaskTags.swift in Sources */,

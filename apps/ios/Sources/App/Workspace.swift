@@ -237,6 +237,7 @@ final class Workspace {
     var reminderNotice: String? { taskDetail == nil ? reminders?.notice : nil }
     var assistantDatasetID: UUID? { snapshot?.datasetId }
 
+    var backupStore: TaskFileStore? { store }
     private(set) var needsRecovery = false
     var weeklyReview: String? { snapshot?.weeklyReview(through: TaskDay(now, timeZone: calendar.timeZone)) }
 

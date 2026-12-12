@@ -29,6 +29,7 @@ struct TaskSettings: View {
     }
 
     let history: [TaskWorkspace.CompletedDay]
+    let workspace: TaskWorkspace
     let weeklyReview: String?
     let updates: AppUpdates
     let models: TaskModelSettings
@@ -54,7 +55,9 @@ struct TaskSettings: View {
                             .font(.title2.weight(.semibold))
                             .accessibilityAddTraits(.isHeader)
                         switch section {
-                        case .history: historyContent
+                        case .history:
+                            TaskBackupView(store: workspace.backupStore, reload: workspace.reload)
+                            historyContent
                         case .appearance: appearanceContent
                         case .language: languageContent
                         case .model: TaskModelSettingsView(models: models, onUse: onUseModel)
